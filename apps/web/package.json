@@ -1,8 +1,8 @@
 {
-  "license": "MIT",
   "name": "web",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "node scripts/copy-assets.mjs && next build",
